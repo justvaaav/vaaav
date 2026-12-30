@@ -54,7 +54,7 @@ async function sendSmtp(subject: string, body: string, replyTo: string) {
   };
 
   try {
-    await readReply(); // server greeting
+    await readReply();
     await command("EHLO vaaavnaturalfpcl.com", [250]);
     await command("AUTH LOGIN", [334]);
     await command(Buffer.from(MAILBOX).toString("base64"), [334]);
@@ -79,6 +79,7 @@ async function sendSmtp(subject: string, body: string, replyTo: string) {
     socket.write(message + "\r\n");
     const accepted = await readReply();
     if (!accepted.startsWith("250")) throw new Error("SMTP could not accept the enquiry.");
+    console.info("Zoho SMTP accepted website enquiry message.", accepted.trim().slice(0, 120));
     await command("QUIT", [221]);
   } finally {
     socket.end();
@@ -89,6 +90,7 @@ export async function POST(request: Request) {
   try {
     const form = await request.formData();
     if (clean(form.get("_honey"), 200)) {
+      console.warn("Website enquiry ignored: honeypot field was populated.");
       return NextResponse.redirect(new URL("/thank-you", request.url), 303);
     }
 
