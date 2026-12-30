@@ -9,6 +9,6 @@ export const metadata: Metadata = {
  robots: { index: true, follow: true },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
- const organization = { "@context":"https://schema.org", "@type":"Organization", name:"VAAAV NATURAL", url:"https://www.vaaavnaturalfpcl.com", email:"info@vaaavnaturalfpcl.com", contactPoint:{ "@type":"ContactPoint", contactType:"business enquiries", email:"info@vaaavnaturalfpcl.com", telephone:"+91-8885445486" } };
+ const organization = { "@context":"https://schema.org", "@type":"Organization", name:"VAAAV NATURAL", legalName:"VAAAV NATURAL Farmer Producer Company Limited", url:"https://www.vaaavnaturalfpcl.com", email:"info@vaaavnaturalfpcl.com", identifier:"U01301TS2025PTC199002", address:{"@type":"PostalAddress", streetAddress:"5-3-221, Vidyanagar Colony", addressLocality:"Kamareddy", postalCode:"503111", addressRegion:"Telangana", addressCountry:"IN"}, contactPoint:{ "@type":"ContactPoint", contactType:"business enquiries", email:"info@vaaavnaturalfpcl.com", telephone:"+91-8885445486" } };
  return <html lang="en"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(organization)}} /></body></html>;
 }
