@@ -3,13 +3,22 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vaaavnaturalfpcl.com"),
-  title: { default: "VAAAV NATURAL | Connecting Indian Agriculture to Global Markets", template: "%s | VAAAV NATURAL" },
-  description: "A trusted Indian sourcing and supply partner for rice, millets, pulses, spices and other agricultural products for global buyers.",
+  title: { default: "VAAAV NATURAL | Indian Agricultural Sourcing & Supply", template: "%s | VAAAV NATURAL" },
+  description: "Explore Indian black rice, millets, pulses and spices for international sourcing enquiries with VAAAV NATURAL.",
   applicationName: "VAAAV NATURAL",
-  openGraph: { title: "VAAAV NATURAL", description: "Connecting Indian Agriculture to Global Markets", type: "website", locale: "en_IN" },
+  alternates: { canonical: "/" },
+  openGraph: { title: "VAAAV NATURAL", description: "Connecting Indian Agriculture to Global Markets", type: "website", locale: "en_IN", url: "https://vaaavnaturalfpcl.com" },
   robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+  const organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "VAAAV NATURAL",
+    url: "https://vaaavnaturalfpcl.com",
+    email: "info@vaaavnaturalfpcl.com",
+    contactPoint: { "@type": "ContactPoint", contactType: "business enquiries", email: "info@vaaavnaturalfpcl.com", telephone: "+91-8885445486" }
+  };
+  return <html lang="en"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(organization)}} /></body></html>;
 }
