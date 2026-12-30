@@ -3,7 +3,7 @@ import tls from "node:tls";
 
 export const runtime = "nodejs";
 
-const HOST = "smtppro.zoho.in";
+const HOST = "smtp.zoho.in";
 const PORT = 465;
 const MAILBOX = "info@vaaavnaturalfpcl.com";
 
