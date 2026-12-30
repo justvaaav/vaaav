@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://vaaav.com"),
+  metadataBase: new URL("https://vaaavnaturalfpcl.com"),
   title: { default: "VAAAV NATURAL | Connecting Indian Agriculture to Global Markets", template: "%s | VAAAV NATURAL" },
   description: "A trusted Indian sourcing and supply partner for rice, millets, pulses, spices and other agricultural products for global buyers.",
   applicationName: "VAAAV NATURAL",
