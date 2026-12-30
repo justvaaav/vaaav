@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
  metadataBase: new URL("https://www.vaaavnaturalfpcl.com"),
- title: { default: "VAAAV NATURAL | Indian Products, Sourcing & Supply", template: "%s | VAAAV NATURAL" },
+ title: { default: "VAAAV NATURAL | Indian Products & Sourcing", template: "%s | VAAAV NATURAL" },
  description: "Explore Indian rice, millets, pulses, spices, forest and natural products, and traditional handicrafts for sourcing enquiries with VAAAV NATURAL.",
  applicationName: "VAAAV NATURAL", alternates: { canonical: "/" },
  openGraph: { title: "VAAAV NATURAL", description: "Connecting Indian Products and Producers to Buyers", type: "website", locale: "en_IN", url: "https://www.vaaavnaturalfpcl.com" },
