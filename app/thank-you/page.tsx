@@ -1,0 +1,5 @@
+import type {Metadata} from "next";
+import Link from "next/link";
+import {PageFrame,InfoBlock} from "@/components/marketing";
+export const metadata:Metadata={title:"Thank You | VAAAV NATURAL",robots:{index:false,follow:false}};
+export default function ThankYou(){return <PageFrame eyebrow="ENQUIRY SUBMITTED" title="Thank you for contacting VAAAV NATURAL." lead="Your enquiry has been submitted through our website form. We will review the details and respond using the contact information you provided."><InfoBlock title="What happens next">Please check your email for any form-service verification message if this is the first time the website form is being used. Your enquiry is not treated as received until the form submission service confirms it.</InfoBlock><p><Link href="/products" style={{color:"#526c42",fontWeight:700}}>Explore our product categories ↗</Link></p></PageFrame>}
