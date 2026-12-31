@@ -31,7 +31,7 @@ export default function Home() {
      <div className="brand-kicker">CONNECTING INDIA’S AGRICULTURAL HERITAGE WITH GLOBAL MARKETS</div>
      <h1>India’s Natural &amp; Agricultural Produce.<br/><em>Connected with Global Buyers.</em></h1>
      <p>Bringing together India’s agricultural diversity, producer communities and international market opportunities through thoughtful, transparent sourcing.</p>
-     <div className="brand-hero-actions"><Link className="brand-btn gold" href="/products">Explore Products <span>↗</span></Link><Link className="brand-btn outline" href="/contact">Connect with Us <span>↗</span></Link></div>
+     <div className="brand-hero-actions"><Link className="brand-btn gold" href="/products">Explore Products <span>↗</span></Link><Link className="brand-btn outline" href="/visit-india">Plan Your Visit to India <span>↗</span></Link></div>
     </div>
    </div>
    <div className="brand-hero-highlights"><div><b>01</b><strong>Direct-to-Importer</strong><span>Connecting India with global buyers</span></div><div><b>02</b><strong>Traceable Sourcing</strong><span>Product details reviewed per enquiry</span></div><div><b>03</b><strong>Proactive Risk Control</strong><span>Clear specifications before commitment</span></div></div>
