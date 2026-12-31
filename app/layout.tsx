@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
  metadataBase: new URL("https://www.vaaavnaturalfpcl.com"),
- title: { default: "VAAAV NATURAL | Indian Products & Sourcing", template: "%s | VAAAV NATURAL" },
- description: "Explore Indian rice, millets, pulses, spices, forest and natural products, and traditional handicrafts for sourcing enquiries with VAAAV NATURAL.",
+ title: { default: "VAAAV NATURAL | India Sourcing & Global Trade", template: "%s | VAAAV NATURAL" },
+ description: "VAAAV NATURAL Farmer Producer Company Limited connects global buyers with Indian agricultural produce, heritage rice and grains, millets, pulses, spices, forest and natural products, and selected traditional handicrafts through requirement-led sourcing.",
  applicationName: "VAAAV NATURAL", alternates: { canonical: "/" },
- openGraph: { title: "VAAAV NATURAL", description: "Connecting Indian Products and Producers to Buyers", type: "website", locale: "en_IN", url: "https://www.vaaavnaturalfpcl.com" },
+ openGraph: { title: "VAAAV NATURAL | India Sourcing & Global Trade", description: "Connecting global buyers with Indian agricultural produce, natural products and traditional crafts.", type: "website", locale: "en_IN", url: "https://www.vaaavnaturalfpcl.com", siteName: "VAAAV NATURAL" },
+ twitter: { card: "summary_large_image", title: "VAAAV NATURAL | India Sourcing & Global Trade", description: "India-based sourcing for agricultural produce, natural products and traditional handicrafts." },
+ keywords: ["India agricultural sourcing", "Indian black rice supplier", "Indian millet sourcing", "Indian pulses and spices", "forest natural products India", "VAAAV NATURAL FPCL"],
  robots: { index: true, follow: true },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
