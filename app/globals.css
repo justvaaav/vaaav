@@ -124,3 +124,34 @@
 .brand-legal{background:#091f14;color:#9eae9b;padding:17px 0}.brand-legal .container{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:8px}.brand-legal strong{color:#e0e8dc}.brand-home footer{background:#091f14}
 @media(max-width:900px){.brand-category-grid{grid-template-columns:repeat(3,1fr)}.brand-pillars-inner{grid-template-columns:1fr 1fr;gap:25px}.brand-pillars-intro{border-right:0}.brand-pillar:nth-child(3){border:0}.brand-story-grid{gap:10px}.brand-hero-stamp{width:180px}}
 @media(max-width:650px){.brand-hero,.brand-hero-content{min-height:0}.brand-hero-content{display:block;padding-top:65px;padding-bottom:50px}.brand-hero h1{font-size:clamp(38px,10vw,52px)}.brand-hero-text>p{font-size:12px}.brand-hero-stamp{margin:35px 0 0;width:190px}.brand-hero-proof{margin-top:30px;font-size:7px}.brand-products{padding:55px 0}.brand-category-grid{grid-template-columns:repeat(2,1fr);gap:12px}.brand-category-photo{height:145px}.brand-pillars-inner{grid-template-columns:1fr;gap:22px}.brand-pillars-intro{padding:0 0 20px;border-bottom:1px solid #bca64e}.brand-pillar{border-right:0;border-bottom:1px solid #ffffff3b;padding:0 0 18px}.brand-pillar:last-child{border:0}.brand-story-grid{grid-template-columns:1fr}.brand-story-card{min-height:190px}.brand-story-copy{padding:16px}.brand-story-copy h2{font-size:19px}.brand-story-image{min-height:190px}.brand-process-mini{width:43%;flex-direction:column;justify-content:center}.brand-process-mini div{display:flex;align-items:center}.brand-process-mini b{width:24px;height:24px}.brand-journey-inner{display:block}.brand-journey .brand-btn{margin-top:22px}.brand-legal .container{display:grid;gap:6px}}
+
+/* Centered photographic hero: integrated image, message and supporting details */
+.brand-hero{min-height:0;display:flex;flex-direction:column;justify-content:center;background:#183d2b;isolation:isolate}
+.brand-hero-photo{position:absolute;inset:0;background-position:center 48%;background-size:cover;transform:none}
+.brand-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,29,17,.42),rgba(8,29,17,.30) 35%,rgba(8,29,17,.48)),linear-gradient(0deg,rgba(8,29,17,.62),rgba(8,29,17,.12) 55%,rgba(8,29,17,.24))}
+.brand-hero-content{position:relative;z-index:1;min-height:440px;display:flex;align-items:center;justify-content:center;text-align:center;padding-top:62px;padding-bottom:72px}
+.brand-hero-text{width:min(900px,100%);margin:0 auto}
+.brand-kicker{margin:0 auto 20px;max-width:720px;color:#f0d27a;font-size:10px;line-height:1.6;font-weight:800;letter-spacing:.22em}
+.brand-hero h1{max-width:900px;margin:0 auto 18px;color:#fffdf5;font:600 clamp(38px,5.2vw,68px)/1.08 Manrope,sans-serif;letter-spacing:-.05em;text-shadow:0 3px 24px #071b11a8}
+.brand-hero h1 em{font-family:Georgia,serif;font-weight:400;color:#f0d27a}
+.brand-hero-text>p{max-width:680px;margin:0 auto;color:#fffdf1;font-size:14px;line-height:1.85;text-shadow:0 2px 12px #071b11}
+.brand-hero-actions{justify-content:center;margin-top:28px}
+.brand-btn.outline{border-color:#fff9;color:#173321;background:#fff1;color:#fff}
+.brand-hero-highlights{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);width:100%;padding:22px max(24px,calc((100% - 1050px)/2));background:#f7f2e6;border-top:2px solid #d6b24f;border-bottom:2px solid #d6b24f}
+.brand-hero-highlights>div{display:grid;grid-template-columns:34px 1fr;column-gap:12px;align-items:center;padding:5px 26px;border-right:1px solid #d9c99d}
+.brand-hero-highlights>div:last-child{border:0}
+.brand-hero-highlights b{grid-row:span 2;color:#a77b1d;font:italic 17px Georgia}
+.brand-hero-highlights strong{font:700 14px Manrope;color:#173b27}
+.brand-hero-highlights span{font-size:10px;color:#687566;margin-top:3px}
+.brand-wave{display:none}
+@media(max-width:650px){
+ .brand-hero-content{min-height:390px;padding:55px 0 48px}
+ .brand-kicker{font-size:8px;letter-spacing:.16em;margin-bottom:15px}
+ .brand-hero h1{font-size:clamp(34px,9vw,46px);line-height:1.1}
+ .brand-hero-text>p{font-size:12px;padding:0 8px}
+ .brand-hero-actions{gap:9px}
+ .brand-btn{padding:13px 14px;font-size:9px}
+ .brand-hero-highlights{grid-template-columns:1fr;padding:12px 18px}
+ .brand-hero-highlights>div{padding:12px 4px;border-right:0;border-bottom:1px solid #d9c99d}
+ .brand-hero-highlights>div:last-child{border-bottom:0}
+}
