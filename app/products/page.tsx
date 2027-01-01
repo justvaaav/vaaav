@@ -14,7 +14,7 @@ const groups=[
  {marketKey:"millets" as const,name:"Spices",image:"spices.webp",desc:"Whole and processed spice sourcing enquiries.",url:"/products/spices",tag:"SPICES"},
  {marketKey:"forest" as const,name:"Herbs",image:"herbs.webp",desc:"Herbs and botanical products, subject to product identification and sourcing verification.",url:"/products/herbs",tag:"HERBS"},
  {marketKey:"forest" as const,name:"Natural Products",image:"herbs.webp",desc:"Selected natural products, subject to product and sourcing verification.",url:"/products/natural",tag:"NATURAL"},
- {marketKey:"forest" as const,name:"Forest Products",image:"honey.webp",desc:"Lawfully sourced forest produce, subject to permissions and regulatory checks.",url:"/products/forest",tag:"FOREST"},
+ {marketKey:"forest" as const,name:"Forest Produce",image:"honey.webp",desc:"Lawfully sourced forest produce, subject to permissions and regulatory checks.",url:"/products/forest",tag:"FOREST PRODUCE"},
  {marketKey:"millets" as const,name:"Exotic Vegetables",image:"exo.webp",desc:"Exotic and specialty vegetables, subject to variety, season, quality and destination requirements.",url:"/products/exotic-vegetables",tag:"EXOTIC VEG"},
  {marketKey:"handicrafts" as const,name:"Handicrafts",image:"paintings.webp",desc:"Traditional Indian crafts, artisan products and decorative works.",url:"/products/handicrafts",tag:"HANDICRAFTS"}
 ];
