@@ -267,3 +267,12 @@ footer a{
 .nav-menu{
   pointer-events:auto;
 }
+
+
+ /* Rice category: display the complete photograph rather than a cropped background */
+.product-visual[style*="background-image"]{
+  background-size:contain !important;
+  background-repeat:no-repeat !important;
+  background-position:center center !important;
+  background-color:#f7f2e6 !important;
+}
