@@ -14,7 +14,7 @@ create table if not exists public.suppliers (
   created_at timestamptz not null default now()
 );
 
-create unique index if not exists suppliers_email_lower_idx on public.suppliers (lower(email));
+create index if not exists suppliers_email_lower_idx on public.suppliers (lower(email));
 
 create table if not exists public.supplier_listings (
   id uuid primary key default gen_random_uuid(),
