@@ -355,3 +355,13 @@ footer a{
 .brand-introduction-links>a:hover{border-color:#a88a3b;background:#fff}
 .brand-introduction-links span{font:400 10px/1.6 'DM Sans',sans-serif;color:#687566}
 @media(max-width:700px){.brand-introduction{padding:46px 0}.brand-introduction-inner{grid-template-columns:1fr;gap:14px}.brand-introduction-heading h2{font-size:34px}.brand-introduction-links{grid-template-columns:1fr}}
+
+/* Homepage eighth story card: centralised trade channel */
+.brand-story-card.trade-channel{background:#edf0e7}
+.brand-trade-visual{width:43%;flex:0 0 43%;min-height:205px;padding:18px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at center,#fffdf5 0,#e5eadc 72%)}
+.brand-trade-node{width:74%;padding:9px 8px;text-align:center;border:1px solid #c7d2bb;background:#fbfaf6;color:#34533a;font:800 9px Manrope;letter-spacing:.13em}
+.brand-trade-hub{display:flex;align-items:center;justify-content:center;gap:9px;color:#fff;background:#17452c;border:1px solid #b99a45;padding:10px 18px;box-shadow:0 5px 16px #173b2720}
+.brand-trade-hub b{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#f1e6c6;color:#17452c;font:22px Georgia}
+.brand-trade-hub span{font:800 8px/1.35 Manrope;letter-spacing:.12em}
+.brand-trade-visual>small{font-size:7px;letter-spacing:.16em;color:#78856f;font-weight:800}
+@media(max-width:650px){.brand-trade-visual{min-height:190px;padding:12px 8px}.brand-trade-node{width:90%;font-size:8px}.brand-trade-hub{padding:8px 10px;gap:6px}.brand-trade-hub b{width:24px;height:24px;font-size:19px}.brand-trade-hub span{font-size:7px}}
