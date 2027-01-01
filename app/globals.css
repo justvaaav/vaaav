@@ -365,3 +365,21 @@ footer a{
 .brand-trade-hub span{font:800 8px/1.35 Manrope;letter-spacing:.12em}
 .brand-trade-visual>small{font-size:7px;letter-spacing:.16em;color:#78856f;font-weight:800}
 @media(max-width:650px){.brand-trade-visual{min-height:190px;padding:12px 8px}.brand-trade-node{width:90%;font-size:8px}.brand-trade-hub{padding:8px 10px;gap:6px}.brand-trade-hub b{width:24px;height:24px;font-size:19px}.brand-trade-hub span{font-size:7px}}
+
+/* Restore clear, relevant photography for the India visit and connected trade cards */
+.brand-story-image.visit-photo{
+  background-image:linear-gradient(0deg,rgba(13,39,24,.08),rgba(13,39,24,.02)),url("https://pulsarinternational.co.in/photo/1%20%282%29.jpeg");
+  background-size:cover;
+  background-position:center 46%;
+}
+.brand-story-image.trade-photo{
+  width:43%;
+  flex:0 0 43%;
+  min-height:205px;
+  background-image:linear-gradient(0deg,rgba(13,39,24,.12),rgba(13,39,24,.02)),url("https://everdotsai.in/assets/front/img/user/home_settings/69b7ad87343d3.jpeg");
+  background-size:cover;
+  background-position:center;
+}
+@media(max-width:650px){
+  .brand-story-image.visit-photo,.brand-story-image.trade-photo{min-height:190px}
+}
