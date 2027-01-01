@@ -238,3 +238,32 @@
   .brand-story-card.process .brand-process-mini b{flex-basis:23px;width:23px;height:23px;font-size:8px}
   .brand-story-card.process .brand-process-mini span{font-size:8px;line-height:1.35}
 }
+
+ 
+/* Interaction reliability: decorative overlays must never intercept taps or clicks */
+.hero::before,
+.brand-hero-photo,
+.brand-hero-shade,
+.brand-wave,
+.brand-category-photo::after{
+  pointer-events:none !important;
+}
+a,
+button,
+[role="button"]{
+  pointer-events:auto;
+  touch-action:manipulation;
+}
+.hero-actions a,
+.brand-hero-actions a,
+.product-info a,
+.brand-category,
+.nav a,
+.nav-cta,
+footer a{
+  position:relative;
+  z-index:2;
+}
+.nav-menu{
+  pointer-events:auto;
+}
