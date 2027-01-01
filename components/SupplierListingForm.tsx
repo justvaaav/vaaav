@@ -46,6 +46,7 @@ export default function SupplierListingForm() {
       <label>Available until<input name="available_until" type="date" /></label>
     </div>
     <label>Additional details<textarea name="details" rows={3} maxLength={2000} placeholder="Packing, processing, crop season, quality details..." /></label>
+    <label style={{display:"flex",gap:10,alignItems:"flex-start"}}><input type="checkbox" name="whatsapp_opt_in" value="yes" required style={{width:"auto",marginTop:4}} /> I agree to receive product enquiry notifications from VAAAV NATURAL through WhatsApp at the number provided.</label>
     <p>Your contact details remain private with VAAAV NATURAL. This product listing is reviewed before it can appear to consumers. All buyer communication is routed through VAAAV NATURAL.</p>
     <button className="button button-primary" type="submit" disabled={busy}>{busy ? "Submitting..." : "Submit Product for Review ↗"}</button>
     {result && <p role="status">{result}</p>}
