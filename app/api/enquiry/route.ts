@@ -11,6 +11,10 @@ function clean(value: FormDataEntryValue | null, max = 4000) {
   return String(value ?? "").replace(/[\r\n]+/g, " ").trim().slice(0, max);
 }
 
+function cleanMessage(value: FormDataEntryValue | null, max = 12000) {
+  return String(value ?? "").replace(/\r/g, "").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "").trim().slice(0, max);
+}
+
 async function sendSmtp(subject: string, body: string, replyTo: string) {
   const password = process.env.ZOHO_SMTP_PASSWORD;
   if (!password) throw new Error("Email service is not configured.");
@@ -99,7 +103,7 @@ export async function POST(request: Request) {
     const type = clean(form.get("enquiry_type"), 100);
     const product = clean(form.get("product"), 300);
     const phone = clean(form.get("phone"), 40);
-    const message = clean(form.get("message"), 12000);
+    const message = cleanMessage(form.get("message"), 12000);
 
     if (!name || !email || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return NextResponse.json({ error: "Please provide your name, a valid email and enquiry details." }, { status: 400 });
