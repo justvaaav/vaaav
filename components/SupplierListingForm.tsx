@@ -9,13 +9,14 @@ export default function SupplierListingForm() {
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const form = event.currentTarget;
     setBusy(true); setResult(""); setError("");
     try {
-      const response = await fetch("/api/supplier-listings", { method: "POST", body: new FormData(event.currentTarget) });
+      const response = await fetch("/api/supplier-listings", { method: "POST", body: new FormData(form) });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || "Submission failed.");
       setResult(data.message || "Submitted to VAAAV NATURAL.");
-      event.currentTarget.reset();
+      form.reset();
     } catch (err) {
       setError(err instanceof Error ? err.message : "Submission failed.");
     } finally { setBusy(false); }
