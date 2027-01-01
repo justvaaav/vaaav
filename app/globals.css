@@ -172,6 +172,8 @@
   .brand-pillars-intro{padding:0 0 22px;margin-bottom:4px;border-right:0;border-bottom:1px solid #bca64e}
   .brand-pillar{width:100%;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 8px;border-right:0;border-bottom:1px solid #ffffff3b}
   .brand-pillars-inner>.brand-pillar:last-child{border-bottom:0}
+  /* Keep a clear horizontal divider specifically between PRODUCTS and SAFETY */
+  .brand-pillars-inner>.brand-pillar:nth-child(3){border-bottom:1px solid rgba(255,255,255,.38);padding-bottom:22px}
   .brand-pillar p{max-width:300px;margin:0 auto}
   .brand-story-card.process{flex-direction:column}
   .brand-story-card.process .brand-story-copy{width:100%}
