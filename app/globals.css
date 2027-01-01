@@ -383,3 +383,13 @@ footer a{
 @media(max-width:650px){
   .brand-story-image.visit-photo,.brand-story-image.trade-photo{min-height:190px}
 }
+
+/* Refreshed homepage photography: real agricultural and product context */
+.brand-story-image.lab{background-image:linear-gradient(0deg,rgba(15,42,27,.08),rgba(15,42,27,.02)),url("https://www.sgs.com/-/media/sgscorp/images/temporary/hero-agricultural-commodities-testing-1600px.cdn.en-UA.1.png");background-size:cover;background-position:center}
+.brand-story-image.grains{background-image:linear-gradient(0deg,rgba(15,42,27,.04),rgba(15,42,27,.01)),url("https://www.exportersfromindia.com/assets/img/all-products-exporters-in-india/food-items-exporters-in-india.webp");background-size:cover;background-position:center}
+.brand-story-image.landscape{background-image:linear-gradient(0deg,rgba(15,42,27,.10),rgba(15,42,27,.02)),url("https://bloomorganicbazaar.com/cdn/shop/articles/Baisakhi_The_Organic_Farmer_s_Payoff_Image_for_SM_18bda2be-9982-4c87-8b3e-9fd771702aa4.png?crop=center&height=1200&v=1776020333&width=1200");background-size:cover;background-position:center 45%}
+/* Trade-channel photograph left, copy right */
+.brand-story-card.trade-channel{flex-direction:row-reverse}
+.brand-story-card.trade-channel .brand-story-image.trade-photo{order:0}
+.brand-story-card.trade-channel .brand-story-copy{order:1}
+@media(max-width:650px){.brand-story-card.trade-channel{flex-direction:column}.brand-story-card.trade-channel .brand-story-image.trade-photo{width:100%;flex-basis:auto}}
