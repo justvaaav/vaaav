@@ -37,25 +37,16 @@ export async function POST(request: Request) {
 
     const supplierId = randomUUID();
     const listingId = randomUUID();
-    const existingSuppliers = await supabaseRequest<Array<{ id: string }>>(`suppliers?select=id&email=eq.${encodeURIComponent(email)}&limit=1`);
-    const matchedSupplierId = existingSuppliers[0]?.id || supplierId;
-    if (!existingSuppliers[0]) {
-      await supabaseRequest("suppliers", {
-        method: "POST",
-        headers: { Prefer: "return=minimal" },
-        body: JSON.stringify({ id: supplierId, name, email, phone, supplier_type: supplierType || "Farmer / Supplier", whatsapp_opt_in: true, status: "pending" }),
-      });
-    } else {
-      await supabaseRequest(`suppliers?id=eq.${encodeURIComponent(matchedSupplierId)}`, {
-        method: "PATCH", headers: { Prefer: "return=minimal" },
-        body: JSON.stringify({ name, phone, supplier_type: supplierType || "Farmer / Supplier", whatsapp_opt_in: true }),
-      });
-    }
+    await supabaseRequest("suppliers", {
+      method: "POST",
+      headers: { Prefer: "return=minimal" },
+      body: JSON.stringify({ id: supplierId, name, email, phone, supplier_type: supplierType || "Farmer / Supplier", whatsapp_opt_in: true, status: "pending" }),
+    });
     await supabaseRequest("supplier_listings", {
       method: "POST",
       headers: { Prefer: "return=minimal" },
       body: JSON.stringify({
-        id: listingId, supplier_id: matchedSupplierId, product_name: product, variety,
+        id: listingId, supplier_id: supplierId, product_name: product, variety,
         source_location: location, quantity, unit, available_from: availableFrom || null,
         available_until: availableUntil || null, details, status: "pending",
       }),
