@@ -98,7 +98,8 @@ export async function POST(request: Request) {
     const email = clean(form.get("email"), 254);
     const type = clean(form.get("enquiry_type"), 100);
     const product = clean(form.get("product"), 300);
-    const message = clean(form.get("message"), 4000);
+    const phone = clean(form.get("phone"), 40);
+    const message = clean(form.get("message"), 12000);
 
     if (!name || !email || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return NextResponse.json({ error: "Please provide your name, a valid email and enquiry details." }, { status: 400 });
@@ -109,10 +110,11 @@ export async function POST(request: Request) {
       "",
       `Name: ${name}`,
       `Email: ${email}`,
+      `Phone (provided by sender): ${phone || "Not provided"}`,
       `Enquiry type: ${type || "Not specified"}`,
       `Product: ${product || "Not specified"}`,
       "",
-      "Requirement:",
+      "Requirement / registration details:",
       message,
     ].join("\n");
 
@@ -121,7 +123,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error("Website enquiry email failed:", error);
     return NextResponse.json(
-      { error: "We could not send your enquiry right now. Please email info@vaaavnaturalfpcl.com or contact us on WhatsApp." },
+      { error: "We could not submit your enquiry right now. Please try again later." },
       { status: 500 },
     );
   }
