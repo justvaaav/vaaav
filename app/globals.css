@@ -313,3 +313,33 @@ footer a{
  .brand-journey-actions{justify-content:flex-start;margin-top:20px}
  .brand-supplier-actions{display:grid;gap:15px}
 }
+
+
+/* Homepage: editorial Why India history and Why VAAAV positioning */
+.brand-why-india{background:#f7f2e6;padding:76px 0}
+.brand-why-india-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:58px;align-items:center}
+.brand-why-india-visual{min-height:490px;position:relative;overflow:hidden;background:linear-gradient(0deg,rgba(8,30,17,.72),rgba(8,30,17,.04) 58%),url("https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1100&q=85") center/cover}
+.brand-history-stamp{position:absolute;top:25px;left:25px;background:#f7f2e6;color:#173b27;padding:17px 20px;display:grid;gap:5px;box-shadow:0 10px 30px #10251a30}
+.brand-history-stamp span{font:italic 32px Georgia;color:#9a741f}
+.brand-history-stamp b{font:700 11px/1.5 Manrope}
+.brand-history-caption{position:absolute;bottom:22px;left:24px;right:24px;color:#fff;font-size:9px;letter-spacing:.18em;font-weight:800}
+.brand-why-india-copy h2,.brand-why-vaaav-heading h2{font:600 clamp(32px,4vw,47px)/1.12 Manrope,sans-serif;letter-spacing:-.045em;margin:13px 0 20px}
+.brand-why-india-copy h2 em{font:400 1em Georgia;color:#71845e}
+.brand-why-india-copy>p{font-size:12px;line-height:1.9;color:#5f6c5e;margin:0 0 14px}
+.brand-history-note{margin-top:22px;padding:16px 18px;border-left:3px solid #b48b32;background:#eeeadc;display:grid;gap:6px}
+.brand-history-note b{font:700 12px Manrope;color:#29452f}
+.brand-history-note span{font-size:10px;line-height:1.7;color:#657261}
+.brand-why-vaaav{background:linear-gradient(115deg,#102f1e,#1c4930);color:#fff;padding:68px 0}
+.brand-why-vaaav-heading{max-width:760px;text-align:center;margin:0 auto 36px}
+.brand-why-vaaav-heading h2{color:#fff;margin-bottom:16px}
+.brand-why-vaaav-heading h2 em{font:400 1em Georgia;color:#e1ba55}
+.brand-why-vaaav-heading>p{font-size:12px;line-height:1.9;color:#d7e1d5;margin:0 auto;max-width:700px}
+.brand-why-vaaav-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff45;border-bottom:1px solid #ffffff45}
+.brand-why-vaaav-grid article{padding:23px 19px;border-right:1px solid #ffffff45}
+.brand-why-vaaav-grid article:last-child{border-right:0}
+.brand-why-vaaav-grid article>b{font:italic 20px Georgia;color:#e1ba55}
+.brand-why-vaaav-grid h3{font:700 14px Manrope;margin:15px 0 8px}
+.brand-why-vaaav-grid p{font-size:10px;line-height:1.8;color:#d7e1d5;margin:0}
+.brand-why-vaaav-foot{text-align:center;margin:25px auto 0;color:#f0d78d;font:italic 15px Georgia;line-height:1.6}
+@media(max-width:760px){.brand-why-india{padding:52px 0}.brand-why-india-grid{grid-template-columns:1fr;gap:28px}.brand-why-india-visual{min-height:330px}.brand-why-vaaav{padding:52px 0}.brand-why-vaaav-grid{grid-template-columns:1fr 1fr}.brand-why-vaaav-grid article{padding:19px 13px;border-bottom:1px solid #ffffff45}.brand-why-vaaav-grid article:nth-child(2){border-right:0}.brand-why-vaaav-grid article:nth-child(3),.brand-why-vaaav-grid article:nth-child(4){border-bottom:0}}
+@media(max-width:420px){.brand-why-vaaav-grid{grid-template-columns:1fr}.brand-why-vaaav-grid article{border-right:0!important;border-bottom:1px solid #ffffff45!important}.brand-why-vaaav-grid article:last-child{border-bottom:0!important}}
