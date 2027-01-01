@@ -343,3 +343,15 @@ footer a{
 .brand-why-vaaav-foot{text-align:center;margin:25px auto 0;color:#f0d78d;font:italic 15px Georgia;line-height:1.6}
 @media(max-width:760px){.brand-why-india{padding:52px 0}.brand-why-india-grid{grid-template-columns:1fr;gap:28px}.brand-why-india-visual{min-height:330px}.brand-why-vaaav{padding:52px 0}.brand-why-vaaav-grid{grid-template-columns:1fr 1fr}.brand-why-vaaav-grid article{padding:19px 13px;border-bottom:1px solid #ffffff45}.brand-why-vaaav-grid article:nth-child(2){border-right:0}.brand-why-vaaav-grid article:nth-child(3),.brand-why-vaaav-grid article:nth-child(4){border-bottom:0}}
 @media(max-width:420px){.brand-why-vaaav-grid{grid-template-columns:1fr}.brand-why-vaaav-grid article{border-right:0!important;border-bottom:1px solid #ffffff45!important}.brand-why-vaaav-grid article:last-child{border-bottom:0!important}}
+
+/* Compact homepage introduction with dedicated story pages */
+.brand-introduction{background:#f7f2e6;padding:64px 0;border-bottom:1px solid #e5ddc8}
+.brand-introduction-inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.brand-introduction-heading h2{font:600 clamp(30px,3.8vw,44px)/1.13 Manrope,sans-serif;letter-spacing:-.045em;margin:14px 0;color:#183d2b}
+.brand-introduction-heading h2 em{font:400 1em Georgia,serif;color:#788b62}
+.brand-introduction-copy>p{font-size:12px;line-height:1.9;color:#5f6c5e;margin:0 0 13px}
+.brand-introduction-links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.brand-introduction-links>a{display:flex;flex-direction:column;gap:7px;padding:15px 16px;border:1px solid #d9d0ba;background:#fbfaf6;color:#29452f;font:700 12px Manrope}
+.brand-introduction-links>a:hover{border-color:#a88a3b;background:#fff}
+.brand-introduction-links span{font:400 10px/1.6 'DM Sans',sans-serif;color:#687566}
+@media(max-width:700px){.brand-introduction{padding:46px 0}.brand-introduction-inner{grid-template-columns:1fr;gap:14px}.brand-introduction-heading h2{font-size:34px}.brand-introduction-links{grid-template-columns:1fr}}
