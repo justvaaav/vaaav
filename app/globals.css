@@ -393,3 +393,47 @@ footer a{
 .brand-story-card.trade-channel .brand-story-image.trade-photo{order:0}
 .brand-story-card.trade-channel .brand-story-copy{order:1}
 @media(max-width:650px){.brand-story-card.trade-channel{flex-direction:column}.brand-story-card.trade-channel .brand-story-image.trade-photo{width:100%;flex-basis:auto}}
+
+/* Fix trade-channel image sizing and enforce a balanced split layout */
+.brand-story-card.trade-channel{
+  display:grid !important;
+  grid-template-columns:minmax(0,43%) minmax(0,57%);
+  flex-direction:initial;
+  align-items:stretch;
+  min-height:230px;
+}
+.brand-story-card.trade-channel .brand-story-image.trade-photo{
+  grid-column:1;
+  grid-row:1;
+  width:100%;
+  height:100%;
+  min-height:230px;
+  flex:none;
+  order:initial;
+}
+.brand-story-card.trade-channel .brand-story-copy{
+  grid-column:2;
+  grid-row:1;
+  width:auto;
+  min-width:0;
+  padding:24px;
+  order:initial;
+}
+@media(max-width:650px){
+  .brand-story-card.trade-channel{
+    grid-template-columns:minmax(0,1fr);
+    min-height:0;
+  }
+  .brand-story-card.trade-channel .brand-story-image.trade-photo{
+    grid-column:1;
+    grid-row:1;
+    width:100%;
+    height:auto;
+    min-height:190px;
+  }
+  .brand-story-card.trade-channel .brand-story-copy{
+    grid-column:1;
+    grid-row:2;
+    padding:18px;
+  }
+}
