@@ -438,3 +438,8 @@ footer a{
     padding:16px;
   }
 }
+
+
+/* Consistent green page-hero frame across all PageFrame pages */
+.hero > .container{min-height:430px;display:flex;flex-direction:column;justify-content:center;padding-top:64px!important;padding-bottom:64px!important}
+@media(max-width:700px){.hero > .container{min-height:390px;padding-top:48px!important;padding-bottom:48px!important}}
