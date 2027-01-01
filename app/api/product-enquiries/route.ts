@@ -57,8 +57,8 @@ export async function POST(request: Request) {
 
     const rows = await supabaseRequest<Array<{
       id: string; product_name: string; quantity: string; unit: string; supplier_id: string;
-      suppliers: { phone: string } | { phone: string }[];
-    }>>(`supplier_listings?select=id,product_name,quantity,unit,supplier_id,suppliers(phone)&id=eq.${encodeURIComponent(listingId)}&status=eq.approved&limit=1`);
+      suppliers: { phone: string; whatsapp_opt_in: boolean; status: string } | { phone: string; whatsapp_opt_in: boolean; status: string }[];
+    }>>(`supplier_listings?select=id,product_name,quantity,unit,supplier_id,suppliers(phone)&id=eq.${encodeURIComponent(listingId)}&status=eq.approved&suppliers.status=eq.approved&suppliers.whatsapp_opt_in=eq.true&limit=1`);
     const listing = rows[0];
     if (!listing) return NextResponse.json({ error: "This product is no longer available. Please refresh the listings." }, { status: 404 });
 
@@ -74,7 +74,7 @@ export async function POST(request: Request) {
     });
 
     const supplier = Array.isArray(listing.suppliers) ? listing.suppliers[0] : listing.suppliers;
-    if (!supplier?.phone) {
+    if (!supplier?.phone || !supplier.whatsapp_opt_in || supplier.status !== "approved") {
       return NextResponse.json({ ok: true, enquiryId, message: "Your enquiry has reached VAAAV NATURAL. The supplier contact needs verification before notification." });
     }
     try {
