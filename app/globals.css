@@ -276,3 +276,40 @@ footer a{
   background-position:center center !important;
   background-color:#f7f2e6 !important;
 }
+
+/* Homepage buyer/supplier workflow and live listing pathways */
+.brand-workflow{background:#153b2a;color:#fff;padding:62px 0}
+.brand-workflow-heading{max-width:680px;margin:0 auto 30px;text-align:center}
+.brand-workflow-heading h2{font:600 clamp(29px,3.8vw,42px)/1.15 Manrope,sans-serif;letter-spacing:-.04em;margin:12px 0}
+.brand-workflow-heading h2 em{font:400 1em Georgia,serif;color:#e1ba55}
+.brand-workflow-heading p{font-size:11px;line-height:1.8;color:#d4dfd1}
+.brand-workflow-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff45;border-bottom:1px solid #ffffff45}
+.brand-workflow-grid article{padding:22px 20px;min-height:165px;border-right:1px solid #ffffff45}
+.brand-workflow-grid article:last-child{border-right:0}
+.brand-workflow-grid article>b{font:italic 18px Georgia;color:#e1ba55}
+.brand-workflow-grid h3{font:700 14px Manrope;margin:16px 0 7px}
+.brand-workflow-grid p{font-size:10px;line-height:1.7;color:#d2ded0;margin:0}
+.brand-listings{background:#f7f2e6;padding:58px 0}
+.brand-listings-inner{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
+.brand-listings h2{font:600 clamp(30px,3.8vw,43px)/1.12 Manrope;margin:12px 0}
+.brand-listings h2 em{font:400 1em Georgia;color:#71845e}
+.brand-listings p{max-width:540px;font-size:11px;line-height:1.8;color:#657264;margin:0 0 22px}
+.brand-btn.green{display:inline-flex;background:#17452c;color:#fff}
+.brand-btn.green:hover{background:#245b3a}
+.brand-listing-steps{border-left:1px solid #d7d0bd;padding-left:30px;display:grid;gap:17px}
+.brand-listing-steps>div{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:700;color:#304b36}
+.brand-listing-steps b{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#e5eadc;color:#98721f;font:italic 13px Georgia}
+.brand-journey-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.brand-supplier-actions{display:flex;gap:22px;flex-wrap:wrap}
+.brand-supplier-actions a+a{margin-top:10px}
+@media(max-width:700px){
+ .brand-workflow{padding:48px 0}
+ .brand-workflow-grid{grid-template-columns:1fr 1fr}
+ .brand-workflow-grid article{min-height:150px;padding:17px 12px;border-bottom:1px solid #ffffff45}
+ .brand-workflow-grid article:nth-child(2){border-right:0}
+ .brand-workflow-grid article:nth-child(3),.brand-workflow-grid article:nth-child(4){border-bottom:0}
+ .brand-listings-inner{grid-template-columns:1fr;gap:28px}
+ .brand-listing-steps{border-left:0;border-top:1px solid #d7d0bd;padding:22px 0 0}
+ .brand-journey-actions{justify-content:flex-start;margin-top:20px}
+ .brand-supplier-actions{display:grid;gap:15px}
+}
