@@ -440,6 +440,14 @@ footer a{
 }
 
 
-/* Consistent green page-hero frame across all PageFrame pages */
-.hero > .container{min-height:430px;display:flex;flex-direction:column;justify-content:center;padding-top:64px!important;padding-bottom:64px!important}
-@media(max-width:700px){.hero > .container{min-height:390px;padding-top:48px!important;padding-bottom:48px!important}}
+/* Fixed green hero frame: content length must not change the background height */
+.hero{height:430px;min-height:430px;overflow:hidden}
+.hero > .container{height:100%;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding-top:42px!important;padding-bottom:42px!important}
+@media(max-width:700px){
+  .hero{height:520px;min-height:520px}
+  .hero > .container{height:100%;min-height:0;padding:28px 20px!important;justify-content:center}
+  .hero h1{font-size:clamp(31px,8.2vw,40px);line-height:1.08;margin:16px 0 12px}
+  .hero-lead{font-size:12px;line-height:1.6;margin:0}
+  .hero-actions{gap:9px;margin-top:20px;flex-wrap:wrap}
+  .hero-actions .button{padding:12px 13px;font-size:10px}
+}
