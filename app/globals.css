@@ -157,3 +157,26 @@
 }
 
 .market-order-note,.market-context-note{font-size:11px;line-height:1.7;color:#71806c;margin:14px auto 0;max-width:680px;text-align:center}.market-context-note{text-align:left;margin:0 0 22px;padding:12px 15px;background:#eef1e8;border-left:2px solid #91a478;color:#586650}
+
+
+/* Responsive alignment refinements — strategic pillars and four-step process */
+@media (min-width:651px) and (max-width:900px){
+  .brand-pillars-inner{grid-template-columns:1fr 1fr;column-gap:0;row-gap:26px}
+  .brand-pillars-intro{border-right:1px solid #bca64e;padding-right:24px}
+  .brand-pillar{height:100%;display:flex;flex-direction:column;justify-content:center}
+  .brand-pillars-inner>.brand-pillar:nth-child(3){border-right:1px solid #ffffff3b}
+  .brand-pillars-inner>.brand-pillar:nth-child(4){border-right:0}
+}
+@media(max-width:650px){
+  .brand-pillars-inner{grid-template-columns:minmax(0,1fr);gap:0}
+  .brand-pillars-intro{padding:0 0 22px;margin-bottom:4px;border-right:0;border-bottom:1px solid #bca64e}
+  .brand-pillar{width:100%;min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 8px;border-right:0;border-bottom:1px solid #ffffff3b}
+  .brand-pillars-inner>.brand-pillar:last-child{border-bottom:0}
+  .brand-pillar p{max-width:300px;margin:0 auto}
+  .brand-story-card.process{flex-direction:column}
+  .brand-story-card.process .brand-story-copy{width:100%}
+  .brand-story-card.process .brand-process-mini{width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;justify-content:stretch;gap:5px;padding:12px 14px 18px}
+  .brand-story-card.process .brand-process-mini div{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;text-align:center}
+  .brand-story-card.process .brand-process-mini b{flex:0 0 26px;width:26px;height:26px}
+  .brand-story-card.process .brand-process-mini span{font-size:8px;line-height:1.35;white-space:normal}
+}
