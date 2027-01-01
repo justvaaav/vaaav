@@ -58,7 +58,7 @@ export async function POST(request: Request) {
     const rows = await supabaseRequest<Array<{
       id: string; product_name: string; quantity: string; unit: string; supplier_id: string;
       suppliers: { phone: string; whatsapp_opt_in: boolean; status: string } | { phone: string; whatsapp_opt_in: boolean; status: string }[];
-    }>>(`supplier_listings?select=id,product_name,quantity,unit,supplier_id,suppliers(phone)&id=eq.${encodeURIComponent(listingId)}&status=eq.approved&suppliers.status=eq.approved&suppliers.whatsapp_opt_in=eq.true&limit=1`);
+    }>>(`supplier_listings?select=id,product_name,quantity,unit,supplier_id,suppliers!inner(phone,whatsapp_opt_in,status)&id=eq.${encodeURIComponent(listingId)}&status=eq.approved&suppliers.status=eq.approved&suppliers.whatsapp_opt_in=eq.true&limit=1`);
     const listing = rows[0];
     if (!listing) return NextResponse.json({ error: "This product is no longer available. Please refresh the listings." }, { status: 404 });
 
