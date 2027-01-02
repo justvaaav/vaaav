@@ -535,3 +535,15 @@ footer a{
 .feedback-form input:focus,.feedback-form select:focus,.feedback-form textarea:focus{outline:2px solid #b48b32;outline-offset:1px}
 .feedback-form small{font-size:10px;line-height:1.6;color:#66715f}
 @media(max-width:700px){.welcome-overlay{padding:10px}.welcome-modal{grid-template-columns:1fr;max-height:94vh}.welcome-portraits{padding:26px 15px 14px;gap:9px}.welcome-portraits figure>img,.welcome-portraits figure>span{height:190px}.welcome-copy{padding:22px 22px 25px}.welcome-copy h2{font-size:27px;margin:9px 0 12px}.welcome-copy p{font-size:11px}.feedback-layout{grid-template-columns:1fr;gap:20px}}
+
+
+/* About page founder portraits: equal presentation on desktop and mobile */
+.about-founders-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start;text-align:center}
+.about-founder-photo{position:relative;width:100%;height:360px;overflow:hidden;border-radius:18px;background:#edf1e9}
+@media(max-width:640px){
+ .about-founders-grid{gap:14px}
+ .about-founder-photo{height:230px;border-radius:12px}
+}
+@media(max-width:380px){
+ .about-founder-photo{height:190px}
+}
