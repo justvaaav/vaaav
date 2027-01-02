@@ -1,30 +1,24 @@
 import type {Metadata} from "next";
 import Image from "next/image";
 import {PageFrame,InfoBlock} from "@/components/marketing";
-export const metadata:Metadata={title:"About VAAAV NATURAL. FPCL | Our Organisation",description:"A brief introduction to VAAAV NATURAL. FPCL, its farmer-centred origins and its evolving role connecting farmers, suppliers and international buyers.",alternates:{canonical:"/about"}};
-export default function About(){return <PageFrame eyebrow="ABOUT VAAAV NATURAL. FPCL" title="An evolving platform connecting farmers with wider opportunities." lead="VAAAV NATURAL. FPCL is an India-based farmer-centred organisation developing a coordinated platform for agricultural knowledge, product sourcing, supplier connections and domestic and international trade.">
-<section style={{maxWidth:980,margin:"0 auto 42px"}}>
+export const metadata:Metadata={title:"About VAAAV NATURAL. FPCL | Our Organisation",description:"The story, farmer-centred purpose and natural farming inspiration behind VAAAV NATURAL. FPCL.",alternates:{canonical:"/about"}};
+export default function About(){return <PageFrame eyebrow="ABOUT VAAAV NATURAL. FPCL" title="Rooted in farmer self-sustainability. Connecting India with wider opportunities." lead="VAAAV NATURAL. FPCL is developing a coordinated platform that connects farmers, suppliers and international importers, while bringing agricultural knowledge and responsible sourcing information together.">
+<section style={{maxWidth:1000,margin:"0 auto 42px"}}>
 <div className="about-founders-grid">
 <figure style={{margin:0}}>
-<div className="about-founder-photo">
-<Image src="/images/surabhi-sridhar-sharma.webp" alt="Surabhi Sridhar Sharma" fill sizes="(max-width:700px) 46vw, 460px" style={{objectFit:"cover",objectPosition:"center top"}}/>
-</div>
+<div className="about-founder-photo"><Image src="/images/surabhi-sridhar-sharma.webp" alt="Surabhi Sridhar Sharma" fill sizes="(max-width:640px) 46vw, 480px" style={{objectFit:"contain",objectPosition:"center"}}/></div>
 <figcaption style={{paddingTop:14,fontWeight:700,color:"#183e32"}}>Surabhi Sridhar Sharma</figcaption>
 </figure>
 <figure style={{margin:0}}>
-<div style={{position:"relative",width:"100%",height:360,overflow:"hidden",borderRadius:18,background:"#edf1e9"}}>
-<Image src="/images/subash.webp" alt="Padma Shri Subhash Palekar" fill sizes="(max-width:700px) 46vw, 460px" style={{objectFit:"cover",objectPosition:"center top"}}/>
-</div>
+<div className="about-founder-photo"><Image src="/images/subash.webp" alt="Padma Shri Subhash Palekar" fill sizes="(max-width:640px) 46vw, 480px" style={{objectFit:"contain",objectPosition:"center"}}/></div>
 <figcaption style={{paddingTop:14,fontWeight:700,color:"#183e32"}}>Padma Shri Subhash Palekar</figcaption>
 </figure>
 </div>
 </section>
-<InfoBlock title="A brief introduction">Emerging from a commitment to the self-sustainability of small and marginal farmers, VAAAV NATURAL. FPCL took shape through the encouragement and cooperation of aspiring farmers from Sadashivanagar Mandal, Kamareddy District, Telangana, and was established as a registered FPCL in 2025. The journey towards farmer self-reliance that inspired this initiative had been underway since 2013–2014, with the idea of forming an FPO/FPCL taking shape in 2015.</InfoBlock>
-<InfoBlock title="From a connecting website to a wider information platform">VAAAV NATURAL. FPCL is being presented as a connecting website for farmers, suppliers and international importers. At the same time, the platform is being developed into a broader information website, bringing together agricultural knowledge, natural farming perspectives, product categories, farmer and supplier information, quality and sourcing guidance, and domestic and international trade opportunities. The website reflects an evolving structure, with more sections and services being progressively brought together.</InfoBlock>
-<InfoBlock title="Our approach">Our outlook is inspired by farmer self-sustainability and the natural farming work popularised by Padma Shri Subhash Palekar. We value the relationship between soil, crops, water, plants, animals and the wider living ecosystem. We aim to connect this respect for nature with responsible sourcing, clear communication and practical market access.</InfoBlock>
-<InfoBlock title="One coordinated point of connection">Buyer enquiries and supplier communication are coordinated through VAAAV NATURAL. FPCL. Farmers' and suppliers' personal contact details are not openly displayed to buyers through the website. Product availability, specifications, supplier capability, documentation, compliance and transaction responsibilities are reviewed and confirmed for each enquiry.</InfoBlock>
-<div style={{textAlign:"center",padding:"24px 12px 8px",color:"#183e32"}}>
-<h2 style={{fontFamily:"Manrope,sans-serif",fontSize:24}}>VAAAV NATURAL. FPCL</h2>
-<p style={{fontWeight:600}}>Rooted in Nature. Growing Together. Connecting Markets.</p>
-</div>
+<InfoBlock title="Our beginnings — a farmer-centred vision">The roots of this initiative lie in the idea of self-sustainability of small and marginal farmers associated with SRI (Social Responsibilities of Indian) Associations, which began in 2011. The work towards farmer self-reliance that inspired this initiative continued from 2013–2014. The idea of forming an FPO/FPCL took shape in 2015. With the encouragement and cooperation of like-minded aspiring farmers from Sadashivanagar Mandal, Kamareddy District, Telangana, VAAAV NATURAL. FPCL became a registered Farmer Producer Company in 2025.</InfoBlock>
+<InfoBlock title="The inspiration of Subhash Palekar and natural farming">Padma Shri Subhash Palekar is widely associated with the promotion of Zero Budget Natural Farming, an approach that places emphasis on farm-based resources, soil health, biodiversity and reducing dependence on purchased external inputs. His four well-known technical pillars are Beejamrita (seed treatment), Jeevamrita (microbial culture prepared from farm and local resources), Acchadana (mulching) and Waaphasa (soil moisture and air balance). His wider teachings also encourage indigenous seeds, mixed and diverse cropping, integration of livestock, recycling of biomass and careful use of local natural resources. His work has inspired many farmers to explore natural farming practices suited to their own soil, climate and crops. He was awarded the Padma Shri in 2016.</InfoBlock>
+<InfoBlock title="Our outlook — nature as an interconnected system">Our philosophy also reflects the Panchabhutas: Bhumi (Earth), Jalam (Water), Agni (Fire), Vayu (Air) and Akash (Space). We view these elements as a way of expressing the interdependence of soil, water, climate, plants, animals and living systems. This is VAAAV NATURAL. FPCL’s own philosophical framing and should be understood separately from the four technical pillars of Palekar’s natural farming approach.</InfoBlock>
+<InfoBlock title="From a connecting website to a wider information platform">VAAAV NATURAL. FPCL is currently building a connecting website for farmers, suppliers and international importers. The website is also being developed into a wider information-rich platform, bringing together agricultural knowledge, natural farming perspectives, product categories, farmer and supplier information, quality and sourcing guidance, and trade-related information. New sections and information are being progressively added as the platform develops.</InfoBlock>
+<InfoBlock title="One coordinated point of connection">Buyer enquiries and supplier communication are coordinated through VAAAV NATURAL. FPCL. Farmers’ and suppliers’ personal contact details are not openly displayed to buyers, and buyer contact information is not openly shared with suppliers. Product availability, specifications, supplier capability, documentation, compliance, commercial terms and transaction responsibilities are reviewed and confirmed for each enquiry.</InfoBlock>
+<div style={{textAlign:"center",padding:"24px 12px 8px",color:"#183e32"}}><h2 style={{fontFamily:"Manrope,sans-serif",fontSize:24}}>VAAAV NATURAL. FPCL</h2><p style={{fontWeight:600}}>Rooted in Nature. Growing Together. Connecting Markets.</p></div>
 </PageFrame>}
