@@ -98,12 +98,33 @@ export async function POST(request: Request) {
       return NextResponse.redirect(new URL("/thank-you", request.url), 303);
     }
 
+    const formType = clean(form.get("form_type"), 30);
     const name = clean(form.get("name"), 120);
     const email = clean(form.get("email"), 254);
     const type = clean(form.get("enquiry_type"), 100);
     const product = clean(form.get("product"), 300);
     const phone = clean(form.get("phone"), 40);
     const message = cleanMessage(form.get("message"), 12000);
+
+    if (formType === "feedback") {
+      const digits = phone.replace(/[^0-9]/g, "");
+      if (!name || !phone || digits.length < 7 || digits.length > 15) {
+        return NextResponse.json({ error: "Please provide your name and a valid phone number." }, { status: 400 });
+      }
+      const feedbackBody = [
+        "New feedback received from vaaavnaturalfpcl.com",
+        "",
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Email: ${email || "Not provided"}`,
+        `Feedback category: ${type || "General feedback"}`,
+        "",
+        "Feedback:",
+        message || "No additional comments provided.",
+      ].join("\n");
+      await sendSmtp("New website feedback - VAAAV NATURAL", feedbackBody, email);
+      return NextResponse.redirect(new URL("/thank-you", request.url), 303);
+    }
 
     if (!name || !email || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return NextResponse.json({ error: "Please provide your name, a valid email and enquiry details." }, { status: 400 });
