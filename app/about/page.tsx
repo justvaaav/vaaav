@@ -4,9 +4,9 @@ import {PageFrame,InfoBlock} from "@/components/marketing";
 export const metadata:Metadata={title:"About VAAAV NATURAL. FPCL | Our Organisation",description:"A brief introduction to VAAAV NATURAL. FPCL, its farmer-centred origins and its evolving role connecting farmers, suppliers and international buyers.",alternates:{canonical:"/about"}};
 export default function About(){return <PageFrame eyebrow="ABOUT VAAAV NATURAL. FPCL" title="An evolving platform connecting farmers with wider opportunities." lead="VAAAV NATURAL. FPCL is an India-based farmer-centred organisation developing a coordinated platform for agricultural knowledge, product sourcing, supplier connections and domestic and international trade.">
 <section style={{maxWidth:980,margin:"0 auto 42px"}}>
-<div style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:28,alignItems:"start",textAlign:"center"}}>
+<div className="about-founders-grid">
 <figure style={{margin:0}}>
-<div style={{position:"relative",width:"100%",height:360,overflow:"hidden",borderRadius:18,background:"#edf1e9"}}>
+<div className="about-founder-photo">
 <Image src="/images/surabhi-sridhar-sharma.webp" alt="Surabhi Sridhar Sharma" fill sizes="(max-width:700px) 46vw, 460px" style={{objectFit:"cover",objectPosition:"center top"}}/>
 </div>
 <figcaption style={{paddingTop:14,fontWeight:700,color:"#183e32"}}>Surabhi Sridhar Sharma</figcaption>
