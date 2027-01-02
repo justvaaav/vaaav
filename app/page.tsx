@@ -3,12 +3,18 @@ import { headers } from "next/headers";
 import { SiteHeader, SiteFooter } from "@/components/marketing";
 import { getMarketContext, prioritizeByMarket } from "@/lib/market-priorities";
 const categories = [
- {n:"01",marketKey:"rice" as const,image:"rice.webp",name:"Rice & Grains",desc:"Heritage rice varieties and selected Indian grains.",href:"/products/rice",cls:"rice",tag:"GRAIN HERITAGE"},
- {n:"02",marketKey:"millets" as const,image:"millets.webp",name:"Millets",desc:"Traditional millets sourced against buyer requirements.",href:"/products/millets",cls:"millets",tag:"TRADITIONAL CROPS"},
- {n:"03",marketKey:"pulses" as const,image:"pulses.webp",name:"Pulses",desc:"Selected pulses with product-specific specifications.",href:"/products/pulses",cls:"pulses",tag:"PLANT PROTEIN"},
- {n:"04",marketKey:"spices" as const,image:"spices.webp",name:"Spices",desc:"Indian spices, with details confirmed for each enquiry.",href:"/products/spices",cls:"spices",tag:"INDIAN FLAVOUR"},
- {n:"05",marketKey:"forest" as const,image:"herbs.webp",name:"Forest & Natural",desc:"Selected natural products, subject to lawful sourcing and checks.",href:"/products/forest-natural",cls:"forest",tag:"NATURAL ORIGINS"},
- {n:"06",marketKey:"handicrafts" as const,image:"paintings.webp",name:"Handicrafts",desc:"Traditional art, paintings and craft products from India.",href:"/products/handicrafts",cls:"craft",tag:"CULTURAL CRAFT"}
+ {n:"01",marketKey:"rice" as const,image:"rice.webp",name:"Rice",desc:"Indian rice varieties and buyer-specific sourcing enquiries.",href:"/products/rice",cls:"rice",tag:"RICE"},
+ {n:"02",marketKey:"millets" as const,image:"wheat.webp",name:"Wheat",desc:"Wheat sourcing enquiries with grade, quality and destination specifications.",href:"/products/wheat",cls:"grain",tag:"WHEAT"},
+ {n:"03",marketKey:"millets" as const,image:"sorghum.webp",name:"Sorghum",desc:"Sorghum (Jowar) enquiries by variety, grain quality and quantity.",href:"/products/sorghum",cls:"grain",tag:"SORGHUM"},
+ {n:"04",marketKey:"millets" as const,image:"maize.webp",name:"Maize",desc:"Maize sourcing enquiries with product form and quality requirements.",href:"/products/maize",cls:"grain",tag:"MAIZE"},
+ {n:"05",marketKey:"millets" as const,image:"millets.webp",name:"Millets",desc:"Explore millet varieties and product-specific sourcing options.",href:"/products/millets",cls:"millets",tag:"MILLETS"},
+ {n:"06",marketKey:"millets" as const,image:"pulses.webp",name:"Pulses",desc:"Pulse varieties sourced against buyer requirements.",href:"/products/pulses",cls:"pulses",tag:"PULSES"},
+ {n:"07",marketKey:"millets" as const,image:"spices.webp",name:"Spices",desc:"Whole and processed spice sourcing enquiries.",href:"/products/spices",cls:"spices",tag:"SPICES"},
+ {n:"08",marketKey:"forest" as const,image:"herbs.webp",name:"Herbs",desc:"Herbs and botanical products, subject to product identification and sourcing verification.",href:"/products/herbs",cls:"forest",tag:"HERBS"},
+ {n:"09",marketKey:"forest" as const,image:"herbs.webp",name:"Natural Products",desc:"Selected natural products, subject to product and sourcing verification.",href:"/products/natural",cls:"forest",tag:"NATURAL"},
+ {n:"10",marketKey:"forest" as const,image:"honey.webp",name:"Forest Produce",desc:"Lawfully sourced forest produce, subject to permissions and regulatory checks.",href:"/products/forest",cls:"forest",tag:"FOREST PRODUCE"},
+ {n:"11",marketKey:"millets" as const,image:"exo.webp",name:"Exotic Vegetables",desc:"Exotic and specialty vegetables, subject to variety, season, quality and destination requirements.",href:"/products/exotic-vegetables",cls:"vegetables",tag:"EXOTIC VEG"},
+ {n:"12",marketKey:"handicrafts" as const,image:"paintings.webp",name:"Handicrafts",desc:"Traditional Indian crafts, artisan products and decorative works.",href:"/products/handicrafts",cls:"craft",tag:"HANDICRAFTS"}
 ];
 const pillars = [
  {n:"01",icon:"↗",title:"PROCESS",headline:"Direct-to-Importer",copy:"A clear, requirement-led path between buyers and potential Indian producers and suppliers."},
