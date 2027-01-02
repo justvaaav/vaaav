@@ -513,7 +513,9 @@ footer a{
 .welcome-close{position:absolute;right:12px;top:10px;z-index:2;border:0;background:#173d2a;color:#fff;width:34px;height:34px;border-radius:50%;font-size:24px;line-height:1;cursor:pointer}
 .welcome-portraits{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:34px 22px;background:#e9eadf;align-content:center}
 .welcome-portraits figure{margin:0;min-width:0;text-align:center}
-.welcome-portraits figure>img,.welcome-portraits figure>span{width:100%;height:310px;object-fit:cover;object-position:center;border:1px solid #d0c7aa;background:#d8ded2}
+.welcome-portraits figure>img,.welcome-portraits figure>span{display:block;width:100%;height:310px;object-fit:contain;object-position:center;border:1px solid #d0c7aa;background:#d8ded2}
+.welcome-portraits figure>span img{display:block;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important}
+.welcome-portraits figure>img{object-fit:contain!important}
 .welcome-portraits figcaption{font:700 11px/1.5 Manrope,sans-serif;color:#29452f;margin-top:10px}
 .welcome-portraits figure>small{display:block;font-size:8px;line-height:1.5;color:#66715f;margin-top:4px}
 .welcome-portraits figure>small a{color:#496b4c;text-decoration:underline}
@@ -534,7 +536,8 @@ footer a{
 .feedback-form input,.feedback-form select,.feedback-form textarea{width:100%;box-sizing:border-box;border:1px solid #d7ddcf;background:#fff;padding:12px 13px;font:400 12px 'DM Sans',sans-serif;color:#243d2b}
 .feedback-form input:focus,.feedback-form select:focus,.feedback-form textarea:focus{outline:2px solid #b48b32;outline-offset:1px}
 .feedback-form small{font-size:10px;line-height:1.6;color:#66715f}
-@media(max-width:700px){.welcome-overlay{padding:10px}.welcome-modal{grid-template-columns:1fr;max-height:94vh}.welcome-portraits{padding:26px 15px 14px;gap:9px}.welcome-portraits figure>img,.welcome-portraits figure>span{height:190px}.welcome-copy{padding:22px 22px 25px}.welcome-copy h2{font-size:27px;margin:9px 0 12px}.welcome-copy p{font-size:11px}.feedback-layout{grid-template-columns:1fr;gap:20px}}
+@media(max-width:700px){.welcome-overlay{padding:10px}.welcome-modal{grid-template-columns:1fr;max-height:94vh}.welcome-portraits{padding:26px 15px 14px;gap:9px}.welcome-portraits figure>img,.welcome-portraits figure>span{height:220px}
+.welcome-portraits figure>span img{height:100%!important}.welcome-copy{padding:22px 22px 25px}.welcome-copy h2{font-size:27px;margin:9px 0 12px}.welcome-copy p{font-size:11px}.feedback-layout{grid-template-columns:1fr;gap:20px}}
 
 
 /* About page founder portraits: equal presentation on desktop and mobile */
