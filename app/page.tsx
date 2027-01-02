@@ -11,8 +11,8 @@ const categories = [
  {n:"06",marketKey:"millets" as const,image:"pulses.webp",name:"Pulses",desc:"Pulse varieties sourced against buyer requirements.",href:"/products/pulses",cls:"pulses",tag:"PULSES"},
  {n:"07",marketKey:"millets" as const,image:"spices.webp",name:"Spices",desc:"Whole and processed spice sourcing enquiries.",href:"/products/spices",cls:"spices",tag:"SPICES"},
  {n:"08",marketKey:"forest" as const,image:"herbs.webp",name:"Herbs",desc:"Herbs and botanical products, subject to product identification and sourcing verification.",href:"/products/herbs",cls:"forest",tag:"HERBS"},
- {n:"09",marketKey:"forest" as const,image:"herbs.webp",name:"Natural Products",desc:"Selected natural products, subject to product and sourcing verification.",href:"/products/natural",cls:"forest",tag:"NATURAL"},
- {n:"10",marketKey:"forest" as const,image:"honey.webp",name:"Forest Produce",desc:"Lawfully sourced forest produce, subject to permissions and regulatory checks.",href:"/products/forest",cls:"forest",tag:"FOREST PRODUCE"},
+ {n:"09",marketKey:"forest" as const,image:"honey.webp",name:"Natural & Forest Produce",desc:"Natural products and lawfully sourced forest produce, subject to product, permission and regulatory checks.",href:"/products/natural-forest",cls:"forest",tag:"NATURAL & FOREST"},
+ {n:"10",marketKey:"millets" as const,image:"veg.webp",name:"Vegetables",desc:"Indian vegetables sourced against variety, season, grade and destination requirements.",href:"/products/vegetables",cls:"vegetables",tag:"VEGETABLES"},
  {n:"11",marketKey:"millets" as const,image:"exo.webp",name:"Exotic Vegetables",desc:"Exotic and specialty vegetables, subject to variety, season, quality and destination requirements.",href:"/products/exotic-vegetables",cls:"vegetables",tag:"EXOTIC VEG"},
  {n:"12",marketKey:"handicrafts" as const,image:"paintings.webp",name:"Handicrafts",desc:"Traditional Indian crafts, artisan products and decorative works.",href:"/products/handicrafts",cls:"craft",tag:"HANDICRAFTS"}
 ];
